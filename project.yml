@@ -1,0 +1,50 @@
+name: DigitalSextant
+options:
+  bundleIdPrefix: com.kzamd22
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  DigitalSextant:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: DigitalSextant
+        excludes:
+          - Info.plist
+    resources:
+      - path: DigitalSextant/Resources/StarCatalog.json
+    info:
+      path: DigitalSextant/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kzamd22.digitalsextant
+        TARGETED_DEVICE_FAMILY: "1" # iPhone only
+        SWIFT_VERSION: "5.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        DEVELOPMENT_TEAM: "" # fill in your own Apple Developer Team ID before building on a device
+
+  DigitalSextantTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: DigitalSextantTests
+    dependencies:
+      - target: DigitalSextant
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+
+schemes:
+  DigitalSextant:
+    build:
+      targets:
+        DigitalSextant: all
+        DigitalSextantTests: [test]
+    test:
+      targets:
+        - DigitalSextantTests
+    run:
+      config: Debug

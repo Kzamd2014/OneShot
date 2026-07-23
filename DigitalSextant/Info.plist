@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>This app uses the camera to photograph stars for celestial navigation sights.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Used to show which stars are above your horizon right now, to correct compass heading for magnetic declination, and to compare your computed position to GPS.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>Used to measure the altitude and bearing of stars you photograph.</string>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>
